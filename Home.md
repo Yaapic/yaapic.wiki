@@ -1,1 +1,11 @@
-Welcome to the yaapic wiki!
+# Yaapic user guide (work in progress)
+
+This is a temporary index; it will be replaced by the final Home page (card W-21).
+
+- [Installation and updates](Installation-and-Updates)
+- [Getting started](Getting-Started)
+- [Workspace and files](Workspace-and-Files)
+- [Collections, folders and history](Collections-Folders-and-History)
+- [Sending HTTP requests](Sending-HTTP-Requests)
+- [Working with responses](Working-with-Responses)
+- [Code generation and JWT decoder](Code-Generation-and-JWT-Decoder)
