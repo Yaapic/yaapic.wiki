@@ -12,3 +12,4 @@ This is a temporary index; it will be replaced by the final Home page (card W-21
 - [Environments and variables](Environments-and-Variables)
 - [Secrets and the vault](Secrets-and-the-Vault)
 - [Authentication](Authentication)
+- [Scripting](Scripting)
