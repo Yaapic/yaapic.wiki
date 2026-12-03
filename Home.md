@@ -24,3 +24,5 @@ This is a temporary index; it will be replaced by the final Home page (card W-21
 - [MQTT](MQTT)
 - [gRPC](gRPC)
 - [GraphQL and SOAP](GraphQL-and-SOAP)
+- [Personalization](Personalization)
+- [Keyboard shortcuts and command palette](Keyboard-Shortcuts-and-Command-Palette)
