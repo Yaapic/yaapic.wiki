@@ -13,3 +13,4 @@ This is a temporary index; it will be replaced by the final Home page (card W-21
 - [Secrets and the vault](Secrets-and-the-Vault)
 - [Authentication](Authentication)
 - [Scripting](Scripting)
+- [Script API reference](Script-API-Reference)
