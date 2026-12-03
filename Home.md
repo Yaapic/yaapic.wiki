@@ -15,3 +15,5 @@ This is a temporary index; it will be replaced by the final Home page (card W-21
 - [Scripting](Scripting)
 - [Script API reference](Script-API-Reference)
 - [Import and export](Import-and-Export)
+- [Collection runner](Collection-Runner)
+- [Command-line runner](Command-Line-Runner)
